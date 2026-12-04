@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
-import HeaderLogo from "@/public/jk-dressmelogodark.png";
-import FooterLogo from "@/public/jk-dressmelogo.png";
+import HeaderLogo from "@/public/LVD_logo_transparent.png";
+import FooterLogo from "@/public/LVD_logo_transparent.png";
 
 interface Props {
   className?: string;
@@ -35,7 +35,7 @@ export default function Logo({
         // Footer: fills its column up to a moderate maximum (320px, 384px, 448px).
         className={
           isHeader
-            ? "h-11 w-auto max-w-[40vw] object-contain sm:h-12 sm:max-w-none md:h-14 lg:h-16"
+            ? "h-7 w-auto max-w-[40vw] object-contain sm:h-8 sm:max-w-none md:h-10 lg:h-12"
             : "h-auto w-full max-w-xs sm:max-w-sm md:max-w-md"
         }
       />
