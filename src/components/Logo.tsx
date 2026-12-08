@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
-import HeaderLogo from "@/public/LVD_logo_transparent.png";
-import FooterLogo from "@/public/LVD_logo_transparent.png";
+import HeaderLogo from "@/public/bivens_clothing.png";
+import FooterLogo from "@/public/bivens_clothing.png";
 
 interface Props {
   className?: string;
