@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
-import HeaderLogo from "@/public/guyman-nigeria-logo-dark.png";
-import FooterLogo from "@/public/guyman-nigeria-logo-light.png";
+import HeaderLogo from "@/public/lb_collections_dark.png";
+import FooterLogo from "@/public/lb_collections_light.png";
 
 interface Props {
   className?: string;
@@ -35,7 +35,7 @@ export default function Logo({
         // Footer: fills its column up to a moderate maximum (320px, 384px, 448px).
         className={
           isHeader
-            ? "h-8 w-auto max-w-[40vw] object-contain sm:h-8 sm:max-w-none md:h-10 lg:h-12"
+            ? "h-10 w-auto max-w-[40vw] object-contain sm:h-10 sm:max-w-none md:h-12 lg:h-14"
             : "h-auto w-full max-w-xs sm:max-w-sm md:max-w-md"
         }
       />
